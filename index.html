@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Habit Tracker</title>
+    <style>
+        #container
+        {
+            border: 2px solid black;
+            width: 500px;
+            text-align: center;
+            padding: 80px;
+            height: 200px;
+            margin-top: 100px;
+            margin-left: 500px;
+            background-color: #90A4AE;
+        }
+
+        button
+        {
+            padding: 10px;
+            border: none;
+            border-radius: 10px;
+        }
+        input
+        {
+            border: none;
+            padding: 10px;
+            border-radius: 10px;
+        }
+            
+
+    </style>
+</head>
+<body>
+    
+    <div id="container">
+        <input type="text" placeholder="Your Habit" id="input">
+        <button type="button" onclick="addHabit()" id="habitInput">Add Habit</button>
+        
+        <div id="habitList"></div>
+    </div>
+
+<script src="script.js"></script>
+</body>
+</html>
